@@ -25,7 +25,7 @@ public class AddCoins {
 	    
 	    //total cents amount
 	    int cents = totalCents % 100;
-	    
+	    	
 	    //if its less than 10 cents its only one digit (.0X)
 	    if (cents < 10) {
 	        return "$" + dollars + ".0" + cents;
