@@ -1,12 +1,13 @@
 /*
-Program: EvensAndOdds.java          December 14, 2026
+Program: DigitExtractor.java          December 18, 2026
 
-Purpose: Create an EvensAndOdds application that generates 25 random integers between 0 and 99 and then
-displays all the evens on one line and all the odds on the next line. 
+Purpose: Create a DigitExtractor application that prompts the user for an integer and then displays the ones,
+tens, and hundreds digit of the number. The DigitExtractor application should include a Num object
+that can return the ones digit, tens digit, hundreds digit, and the whole number.
 
 Author: Denys K.
 School: CHHS
-Course: CSE 2120 Data Structures 1
+Course: CSE 3120 Object-Oriented Programming 1
  
 */
 

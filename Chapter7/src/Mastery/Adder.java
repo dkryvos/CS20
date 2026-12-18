@@ -11,7 +11,7 @@ At the end of the game, Adder displays the player’s score.
 
 Author: Denys K.
 School: CHHS
-Course: CSE 2120 Data Structures 1
+Course: CSE 3120 Object-Oriented Programming 1
  
 */
 
